@@ -1,0 +1,7 @@
+D:\App development practice\Practice2\Practice2\bin\Debug\Practice2.exe.config
+D:\App development practice\Practice2\Practice2\bin\Debug\Practice2.exe
+D:\App development practice\Practice2\Practice2\bin\Debug\Practice2.pdb
+D:\App development practice\Practice2\Practice2\obj\Debug\Practice2.csproj.AssemblyReference.cache
+D:\App development practice\Practice2\Practice2\obj\Debug\Practice2.csproj.CoreCompileInputs.cache
+D:\App development practice\Practice2\Practice2\obj\Debug\Practice2.exe
+D:\App development practice\Practice2\Practice2\obj\Debug\Practice2.pdb
